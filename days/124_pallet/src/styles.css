@@ -1,0 +1,26 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { width: 100%; height: 100%; overflow: hidden; background: #16181f; }
+body { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; color: #f3ebdc; -webkit-font-smoothing: antialiased; }
+.stage { position: fixed; inset: 0; }
+.gl { position: absolute !important; inset: 0; }
+.ui { position: absolute; inset: 0; pointer-events: none; }
+.ui a { pointer-events: auto; cursor: pointer; }
+.nav { position: absolute; top: 33px; right: 45px; display: flex; gap: 20px; }
+.nav a { font-size: 11.5px; font-weight: 500; letter-spacing: 0.02em; color: #f3ebdc; padding-bottom: 3px; }
+.nav a.on { border-bottom: 1.5px dotted #f3ebdc; }
+.tag { font-family: 'Archivo', sans-serif; font-variation-settings: 'wdth' 100, 'wght' 500; position: absolute; top: 51px; left: 0; width: 100%; text-align: center; padding-right: 6px; font-size: 15.5px; font-weight: 500; letter-spacing: 0.01em; }
+.mark { position: absolute; top: 66px; left: 48px; font-family: 'Archivo', sans-serif; font-weight: 800; font-stretch: 125%; font-variation-settings: 'wdth' 125, 'wght' 800; font-size: 94px; line-height: 1; letter-spacing: -0.012em; color: #f3ebdc; white-space: nowrap; }
+.lead { position: absolute; top: 404px; left: 45px; font-family: 'Archivo', sans-serif; font-variation-settings: 'wdth' 100, 'wght' 420; font-size: 26px; line-height: 34px; letter-spacing: -0.005em; }
+.quote { position: absolute; left: 45px; top: 735px; height: 49px; padding: 0 32px; border-radius: 25px; background: #f3ebdc; color: #16181f; font-size: 13.5px; font-weight: 500; display: flex; align-items: center; letter-spacing: 0.01em; }
+.scroll { position: absolute; top: 852px; left: 656px; display: flex; align-items: center; gap: 9px; font-size: 11px; font-weight: 600; letter-spacing: 0.01em; }
+.scroll i { width: 21px; height: 21px; border: 1px dashed #f3ebdc; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-style: normal; font-size: 11px; }
+.card { position: absolute; left: 1148px; top: 649px; width: 247px; height: 215px; background: rgba(70, 68, 68, 0.45); backdrop-filter: blur(4px); padding: 14px 16px; }
+.card h2 { font-family: 'Archivo', sans-serif; font-variation-settings: 'wdth' 112, 'wght' 600; font-size: 22.5px; line-height: 25px; letter-spacing: 0.01em; }
+.card .deco { position: absolute; left: -24px; top: 40px; width: 80px; height: 90px; pointer-events: none; }
+.card hr { border: 0; border-top: 1.5px dotted rgba(243, 235, 220, 0.8); margin: 47px 0 16px; }
+.card p { font-family: 'Archivo', sans-serif; font-variation-settings: 'wdth' 100, 'wght' 420; text-align: right; font-size: 16px; line-height: 21px; }
+.credit { position: absolute; left: 15px; bottom: 15px; z-index: 6; display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-radius: 10px; background: #fff; color: #111; font-size: 13px; font-weight: 500; line-height: 1.35; text-decoration: none; font-family: 'Inter', sans-serif; max-width: 360px; }
+.credit b { font-weight: 500; font-size: 11px; opacity: 0.7; letter-spacing: 0.04em; }
+.credit span { font-size: 11px; opacity: 0.8; }
+.credit .t { font-size: 13px; opacity: 1; font-weight: 700; }
+.credit:hover { background: #ddd; }
