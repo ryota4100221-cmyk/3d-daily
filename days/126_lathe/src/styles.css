@@ -1,0 +1,23 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { width: 100%; height: 100%; overflow: hidden; background: #0b0b0b; }
+body { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+.stage { position: fixed; inset: 0; }
+.ground { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 70% at 80% 40%, #181818 0%, #0d0d0d 60%, #090909 100%); }
+.gl { position: absolute !important; inset: 0; }
+.ui { position: absolute; inset: 0; pointer-events: none; }
+.ui a { pointer-events: auto; cursor: pointer; }
+.nav { position: absolute; left: 32px; top: 16px; display: flex; gap: 37px; font-size: 12.5px; font-weight: 500; letter-spacing: -0.01em; }
+.nav .ir i { display: inline-block; width: 9px; height: 8px; border: 1.3px solid #fff; border-radius: 1px; margin-left: 2px; }
+.brand { position: absolute; left: 0; width: 100%; top: 12px; text-align: center; font-size: 19px; font-weight: 600; letter-spacing: 0.1em; transform: scaleX(1.12); }
+.jp { position: absolute; left: 1208px; top: 14px; width: 51px; height: 21px; border: 1px solid #fff; border-radius: 11px; font-size: 10px; display: flex; align-items: center; justify-content: center; }
+.contact { position: absolute; left: 1276px; top: 13px; width: 132px; height: 22px; background: #fff; color: #111; border-radius: 11px; font-size: 10.5px; font-weight: 500; display: flex; align-items: center; justify-content: center; }
+.head { position: absolute; left: 0; width: 100%; top: 669px; text-align: center; font-family: 'NotoJP', 'Inter', sans-serif; font-weight: 500; font-size: 21px; line-height: 37px; letter-spacing: 0.08em; color: #f4f4f4; text-shadow: 0 0 10px rgba(0,0,0,0.25); }
+.scroll { position: absolute; left: 0; width: 100%; top: 762px; text-align: center; font-size: 10.5px; color: #9a9a9a; letter-spacing: 0.02em; }
+.scroll span { font-size: 9px; margin-left: 4px; }
+.next { position: absolute; left: 0; right: 0; bottom: 0; height: 90px; background: #f7f8fa; }
+.next i { position: absolute; left: 754px; top: 33px; width: 44px; height: 44px; border-radius: 50%; border: 2px solid #111; }
+.credit { position: absolute; left: 15px; bottom: 15px; z-index: 6; display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-radius: 10px; background: #111; color: #f2f1ea; font-size: 13px; font-weight: 500; line-height: 1.35; text-decoration: none; font-family: 'Inter', sans-serif; max-width: 400px; }
+.credit b { font-weight: 500; font-size: 11px; opacity: 0.7; letter-spacing: 0.04em; }
+.credit span { font-size: 11px; opacity: 0.8; }
+.credit .t { font-size: 13px; opacity: 1; font-weight: 700; }
+.credit:hover { background: #333; }
