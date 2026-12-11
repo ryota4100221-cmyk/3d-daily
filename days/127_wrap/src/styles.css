@@ -1,0 +1,16 @@
+html, body, #root { margin: 0; height: 100%; overflow: hidden; background: #8f7fd2; }
+.stage { position: fixed; inset: 0; }
+.logo { position: absolute; left: 32px; top: 26px; z-index: 5; color: #fff; font-family: 'Inter', sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -0.01em; }
+.nav { position: absolute; right: 48px; top: 38px; z-index: 5; display: flex; gap: 33px; color: #fff; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.1em; }
+.copy { position: absolute; left: 58px; top: 680px; z-index: 5; color: rgba(255,255,255,0.86); font-family: 'SerifJP', serif; text-shadow: 0 0 18px rgba(120,100,200,0.25); }
+.copy .l1 { font-size: 33px; letter-spacing: 0.06em; }
+.copy .l2 { font-size: 55px; letter-spacing: 0.02em; margin-top: 2px; }
+.copy sup { font-size: 9px; vertical-align: 22px; opacity: 0.8; }
+.dots { position: absolute; right: 58px; top: 848px; z-index: 5; display: flex; gap: 16px; }
+.dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.45); }
+.dots i:first-child { background: #fff; }
+.credit { position: absolute; left: 15px; bottom: 15px; z-index: 6; display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-radius: 10px; background: #111; color: #f2f1ea; font-size: 13px; font-weight: 500; line-height: 1.35; text-decoration: none; font-family: 'Inter', sans-serif; max-width: 400px; }
+.credit b { font-weight: 500; font-size: 11px; opacity: 0.7; letter-spacing: 0.04em; }
+.credit span { font-size: 11px; opacity: 0.8; }
+.credit .t { font-size: 13px; opacity: 1; font-weight: 700; }
+.credit:hover { background: #333; }
