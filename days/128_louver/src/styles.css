@@ -1,0 +1,22 @@
+@font-face { font-family: 'Mont'; src: url('./fonts/Montserrat.woff2') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'NotoJP'; src: url('./fonts/NotoJP-sub.otf') format('opentype'); }
+@font-face { font-family: 'PlexMono'; src: url('./fonts/PlexMono.ttf') format('truetype'); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { width: 100%; height: 100%; overflow: hidden; background: #0e0f10; }
+.page { position: relative; width: 100%; height: 100%; color: #fff; font-family: 'Mont', sans-serif; }
+.gl { position: absolute !important; inset: 0; }
+.nav { position: absolute; top: 31px; right: 40px; display: flex; gap: 17px; font-size: 11.5px; letter-spacing: 0.06em; font-weight: 400; }
+.nav span { opacity: 0.85; }
+.hero { position: absolute; left: 0; right: 0; top: 357px; text-align: center; pointer-events: none; }
+.hero h1 { font-weight: 400; font-size: 35px; letter-spacing: 0.29em; padding-left: 0.29em; line-height: 1; }
+.hero p { margin-top: 44px; font-family: 'NotoJP', sans-serif; font-size: 15px; letter-spacing: 0.26em; font-weight: 400; }
+.scroll { margin: 31px auto 0; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.scroll span { font-family: 'PlexMono', monospace; font-size: 8px; letter-spacing: 0.18em; color: #8b8d90; }
+.scroll i { display: block; width: 1px; height: 46px; background: linear-gradient(#777, rgba(120,120,120,0)); }
+.coord { position: absolute; left: 44px; bottom: 112px; font-size: 10.5px; letter-spacing: 0.03em; }
+.clock { position: absolute; right: 40px; bottom: 33px; font-size: 11px; letter-spacing: 0.03em; }
+.credit { position: absolute; left: 15px; bottom: 15px; z-index: 6; display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-radius: 10px; background: #f2f1ea; color: #111; font-size: 13px; font-weight: 500; line-height: 1.35; text-decoration: none; font-family: 'Mont', sans-serif; max-width: 400px; }
+.credit b { font-weight: 500; font-size: 11px; opacity: 0.7; letter-spacing: 0.04em; }
+.credit span { font-size: 11px; opacity: 0.8; }
+.credit .t { font-size: 13px; opacity: 1; font-weight: 700; }
+.credit:hover { background: #fff; }
